@@ -1,0 +1,64 @@
+body { 
+  background: linear-gradient (135deg, #ffe0eb, #f8b6cb, #fff0f5);
+  font family: Georgia, serif;
+  colour: #87334e
+  text-align: center;
+  margin: 0;
+  padding: 30px 15pc;
+  min-height: 100vh; 
+}
+.welcome-page {
+  background: #fff8fa;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 45px 25px;
+  border-radius: 25px;
+  box-shadow: 0 8px 30px #d88da8;
+}
+h1 {
+  font-size: 38px;
+  colour: #c23e69;
+}
+.subtitle {
+  font-style: italic;
+  font-size: 20px;
+}
+p{
+  font-size: 17px;
+  line-height: 1.8;
+}
+.hearts {
+  font-size: 35px;
+  colour: #d94f79;
+}
+button {
+  background: #c94370;
+  colour: white; 
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #a72e58;
+}
+.hidden {
+  display: none:
+}
+#letter {
+  margin-top: 30px;
+  padding: 20px
+  background: #ffeaf1;
+  border-radius: 20px;
+}
+h1 {
+  display: block !important;
+  colour: #c94370 !important;
+  font-size: 40px;
+  text-align: center;
+  margin: 20px 0;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin 20px 0 !important;
+}
